@@ -1,0 +1,9 @@
+{
+  "torch_mlp_batch_ms": 0.7626100000925362,
+  "torch_mlp_parameters": 124160,
+  "torch_mlp_state_bytes": 500617,
+  "torch_cnn_batch_ms": 3.4596580010838807,
+  "torch_cnn_parameters": 183008,
+  "torch_cnn_state_bytes": 736741,
+  "sklearn_mlp_parameters": 124160
+}

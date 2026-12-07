@@ -1,0 +1,45 @@
+{
+  "n_subcarriers": 64,
+  "pilot_spacing": 4,
+  "subcarrier_spacing_hz": 15000,
+  "train_samples": 6000,
+  "validation_samples": 1000,
+  "test_samples": 500,
+  "train_snr_min_db": 5,
+  "train_snr_max_db": 25,
+  "test_snr_values_db": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "train_profiles": [
+    "EPA",
+    "EVA"
+  ],
+  "test_profiles": [
+    "EPA",
+    "EVA",
+    "ETU"
+  ],
+  "random_seed": 42,
+  "mlp_hidden_layers": [
+    256,
+    256,
+    128
+  ],
+  "mlp_max_iter": 180,
+  "torch_epochs": 50,
+  "torch_batch_size": 128,
+  "torch_learning_rate": 0.001,
+  "ber_bits_per_snr": 200000,
+  "latency_repeats": 100,
+  "experiment_seeds": [
+    42,
+    123,
+    2026
+  ]
+}
